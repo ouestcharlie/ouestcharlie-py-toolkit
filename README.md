@@ -1,5 +1,8 @@
 # OuEstCharlie Python Toolkit
 
+> [!WARNING]
+> **This repository is no longer maintained.** Its code has been merged into the [OuEstCharlie main repository](https://github.com/ouestcharlie/ouestcharlie), under [`packages/py-toolkit`](https://github.com/ouestcharlie/ouestcharlie/tree/master/packages/py-toolkit). Please open issues and pull requests there.
+
 Shared Python library for building OuEstCharlie photo management agents.
 
 ## Overview
